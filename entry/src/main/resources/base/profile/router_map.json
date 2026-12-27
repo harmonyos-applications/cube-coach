@@ -1,0 +1,29 @@
+{
+  "routerMap": [
+    {
+      "name": "cameraScan",
+      "pageSourceFile": "src/main/ets/pages/CameraScanPage.ets",
+      "buildFunction": "cameraScanBuilder"
+    },
+    {
+      "name": "scan",
+      "pageSourceFile": "src/main/ets/pages/ScanPage.ets",
+      "buildFunction": "scanBuilder"
+    },
+    {
+      "name": "solve",
+      "pageSourceFile": "src/main/ets/pages/SolvePage.ets",
+      "buildFunction": "solveBuilder"
+    },
+    {
+      "name": "lesson",
+      "pageSourceFile": "src/main/ets/pages/LessonPage.ets",
+      "buildFunction": "lessonBuilder"
+    },
+    {
+      "name": "about",
+      "pageSourceFile": "src/main/ets/pages/AboutPage.ets",
+      "buildFunction": "aboutBuilder"
+    }
+  ]
+}
